@@ -1,0 +1,230 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Learning Journey</title>
+<style>
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+    background-color: #eaf2f8;
+    color: #2e3c44;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #3b6b92;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #fff;
+    color: #3b6b92;
+}
+
+/* Section headings */
+h2 {
+    color: #3b6b92;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #5ea3c5;
+    margin: 10px auto 0;
+    border-radius: 4px;
+}
+
+/* Timeline styles */
+.timeline {
+    position: relative;
+    max-width: 700px;
+    margin: 50px auto;
+    padding-left: 40px;
+    border-left: 3px solid #5ea3c5;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+    padding-left: 20px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -33px;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background-color: #3b6b92;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.timeline-item .icon {
+    position: absolute;
+    left: -28px;
+    top: -4px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.timeline-item h3 {
+    margin: 0;
+    color: #3b6b92;
+}
+
+.timeline-item p {
+    margin: 8px 0;
+}
+
+.timeline-item small {
+    display: block;
+    color: #3b6b92;
+    font-weight: 500;
+}
+
+/* Skills Section */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.skills-container .card {
+    flex: 1 1 200px;
+    text-align: center;
+    font-weight: 600;
+    background: linear-gradient(145deg, #d6e4f0, #c8dff0);
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skills-container .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #3b6b92;
+    color: #fff;
+    padding: 30px 20px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+footer a {
+    color: #fff;
+    text-decoration: underline;
+    margin: 0 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Learning Journey</h1>
+    <nav>
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'aboutMe' %}">About Me</a>
+    </nav>
+</header>
+
+<!-- Learning Experiences Timeline -->
+<section>
+    <h2>Learning Experiences in College</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="icon">🎓</div>
+            <h3>Started College</h3>
+            <p>Joined Samtse College of Education for B.Ed in IT and began exploring ICT and teaching methods.</p>
+            <small>2023</small>
+        </div>
+
+        <div class="timeline-item">
+            <div class="icon">📝</div>
+            <h3>Explored Programming Basics</h3>
+            <p>Learned Python syntax, loops, and functions to strengthen coding foundation.</p>
+            <small>2023</small>
+        </div>
+
+        <div class="timeline-item">
+            <div class="icon">🎨</div>
+            <h3>Design & Multimedia Exploration</h3>
+            <p>Experimented with graphic design, photography, and multimedia tools like Photoshop.</p>
+            <small>2024</small>
+        </div>
+
+        <div class="timeline-item">
+            <div class="icon">💾</div>
+            <h3>Database Fundamentals</h3>
+            <p>Learned SQL queries, table creation, and managing data for projects.</p>
+            <small>2025</small>
+        </div>
+
+        <div class="timeline-item">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Learning web development</p>
+            <small>2025</small>
+        </div>
+
+        
+</section>
+
+<!-- Skills Section -->
+<section>
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="card">Python</div>
+        <div class="card">HTML, CSS, JS</div>
+        <div class="card">Teaching Strategies</div>
+        <div class="card">SQL & Database</div>
+        <div class="card">Git & GitHub</div>
+        <div class="card">Teamwork & Adaptability</div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 My Learning Journey | Contact: 08230144.sce@rub.edu.bt</p>
+    <p><a href="https://github.com/Ke-zang">GitHub</a></p>
+</footer>
+
+</body>
+</html>
